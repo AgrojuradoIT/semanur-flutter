@@ -1,0 +1,66 @@
+name: frontend
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 0.0.8+8
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+  dio: ^5.3.3
+  flutter_secure_storage: ^10.0.0
+  provider: ^6.0.5
+  intl: ^0.20.0
+  google_fonts: ^8.0.0
+  dropdown_search: ^6.0.2
+  fl_chart: ^1.2.0
+  image_picker: ^1.0.4
+  flutter_local_notifications: ^21.0.0
+  workmanager: ^0.9.0+3
+  timezone: ^0.11.0
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.1
+  connectivity_plus: ^7.0.0
+  flutter_dotenv: ^5.2.1
+  crypto: ^3.0.6
+  cached_network_image: ^3.4.1
+  mobile_scanner: ^7.0.0
+  uuid: ^4.2.1
+  timeago: ^3.5.0
+  barcode_widget: ^2.0.4
+  linked_scroll_controller: ^0.2.0
+  sqflite_common_ffi: ^2.4.0+2
+  sqlite3_flutter_libs: ^0.5.41
+  url_launcher: ^6.3.1
+  package_info_plus: ^10.1.0
+  open_filex: ^4.7.0
+  pusher_channels_flutter: ^2.6.0
+  firebase_core: ^4.9.0
+  firebase_messaging: ^16.2.2
+  disable_battery_optimization: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
+    - assets/images/

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58488025893",
+    "project_id": "semanur-e234d",
+    "storage_bucket": "semanur-e234d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58488025893:android:877c8bc6a1690d5850a0cc",
+        "android_client_info": {
+          "package_name": "com.semanur.hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMjejFuJWqmRESRX71eXkGEMfT3hO6Mt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
